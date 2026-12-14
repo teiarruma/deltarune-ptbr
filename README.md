@@ -14,10 +14,10 @@
       <a href="https://github.com/teiarruma/deltarune-ptbr/releases/latest/download/DELTARUNEpago_PTBR_op1_Windows.zip">
         <img src="https://img.shields.io/badge/Windows_Steam_pago-0327c3" title="Baixar versão do jogo pago para Windows 10 ou 11 da Steam"/>
     </a>
-    <a href="https://github.com/teiarruma/deltarune-ptbr/releases/download/1.10.11-demo/DELTARUNEdemo_PTBR_op1_Windows.zip">
+    <a href="https://github.com/teiarruma/deltarune-ptbr/releases/download/1.10.12-demo/DELTARUNEdemo_PTBR_op1_Windows.zip">
         <img src="https://img.shields.io/badge/Windows_Steam_demo-0078d7" title="Baixar versão do jogo demo para Windows 10 ou 11 da Steam"/>
     </a>
-    <a href="https://github.com/teiarruma/deltarune-ptbr/releases/download/1.19.6-demo/DELTARUNEdemo_PTBR_op1_Windows.zip">
+    <a href="https://github.com/teiarruma/deltarune-ptbr/releases/download/1.19.7-demo/DELTARUNEdemo_PTBR_op1_Windows.zip">
         <img src="https://img.shields.io/badge/Windows_itch.io_demo-31cece" title="Baixar versão do jogo demo para Windows 7, 10 ou 11 do itch.io" />
     </a>
     <a href="https://github.com/teiarruma/deltarune-ptbr/releases/download/1.10.5/DELTARUNEdemo_PTBR_op2_MacOs64Bits.zip">
